@@ -1,0 +1,97 @@
+{
+  "id": "jean-petit-qui-danse",
+  "kind": "song",
+  "title": "Jean Petit qui danse",
+  "lang": "fr",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De son doigt il danse,",
+        "De son doigt il danse,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    },
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De sa main il danse,",
+        "De sa main il danse,",
+        "De sa main, main, main,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    },
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De son bras il danse,",
+        "De son bras il danse,",
+        "De son bras, bras, bras,",
+        "De sa main, main, main,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    },
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De son pied il danse,",
+        "De son pied il danse,",
+        "De son pied, pied, pied,",
+        "De son bras, bras, bras,",
+        "De sa main, main, main,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    },
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De sa jambe il danse,",
+        "De sa jambe il danse,",
+        "De sa jambe, jambe, jambe,",
+        "De son pied, pied, pied,",
+        "De son bras, bras, bras,",
+        "De sa main, main, main,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    },
+    {
+      "lines": [
+        "Jean Petit qui danse,",
+        "Jean Petit qui danse,",
+        "De sa tête il danse,",
+        "De sa tête il danse,",
+        "De sa tête, tête, tête,",
+        "De sa jambe, jambe, jambe,",
+        "De son pied, pied, pied,",
+        "De son bras, bras, bras,",
+        "De sa main, main, main,",
+        "De son doigt, doigt, doigt,",
+        "Ainsi danse Jean Petit."
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nRonde à gestes cumulative : chaque couplet ajoute une partie du corps, que les enfants agitent en la nommant. Elle vient de l'occitan « Joan Petit que dança ».\n\nOn la rattache souvent à Jean Petit, l'un des chefs de la révolte des croquants à Villefranche-de-Rouergue en 1643, qui fut supplicié : les parties du corps nommées rappelleraient son exécution. Ce lien n'est pas établi.\n\n## Texte\n\nVersion traditionnelle courante, écrite de mémoire par un assistant IA et non recopiée d'une source. Les parties du corps et leur ordre varient selon les versions. Ni auteur ni date n'ont été trouvés."
+}
