@@ -1,0 +1,77 @@
+{
+  "id": "syracuse",
+  "kind": "song",
+  "title": "Syracuse",
+  "lang": "fr",
+  "date": "1962",
+  "tags": [
+    "chanson",
+    "standard"
+  ],
+  "credits": [
+    {
+      "name": "Bernard Dimey",
+      "role": "words"
+    },
+    {
+      "name": "Henri Salvador",
+      "role": "music"
+    }
+  ],
+  "recordings": [
+    {
+      "performer": "Henri Salvador",
+      "year": 1963,
+      "label": "Disques Salvador / Philips"
+    },
+    {
+      "performer": "Jean Sablon",
+      "year": 1962,
+      "label": "La Voix de son maître"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "J'aimerais tant voir Syracuse",
+        "L'île de Pâques et Kairouan",
+        "Et les grands oiseaux qui s'amusent",
+        "À glisser l'aile sous le vent"
+      ]
+    },
+    {
+      "lines": [
+        "Voir les jardins de Babylone",
+        "Et le palais du grand Lama",
+        "Rêver des amants de Vérone",
+        "Au sommet du Fuji-Yama"
+      ]
+    },
+    {
+      "lines": [
+        "Voir le pays du matin calme",
+        "Aller pêcher au cormoran",
+        "Et m'enivrer de vin de palme",
+        "En écoutant chanter le vent"
+      ]
+    },
+    {
+      "lines": [
+        "Avant que ma jeunesse s'use",
+        "Et que mes printemps soient partis",
+        "J'aimerais tant voir Syracuse",
+        "Pour m'en souvenir à Paris"
+      ]
+    },
+    {
+      "lines": [
+        "Avant que ma jeunesse s'use",
+        "Et que mes printemps soient partis",
+        "J'aimerais tant voir Syracuse",
+        "Pour m'en souvenir à Paris"
+      ]
+    }
+  ],
+  "source": "https://fr.wikipedia.org/wiki/Syracuse_(chanson)",
+  "notes": "## Histoire\n\nÉcrite en 1962 par Bernard Dimey et mise en musique par Henri Salvador. Selon Dimey, les paroles sont venues d'abord.\n\n## Interprétations\n\nJean Sablon l'enregistre le premier, en décembre 1962. Henri Salvador et Yves Montand sortent chacun la leur en 1963, presque en même temps ; Montand en fera l'une de ses chansons fétiches.\n\n## Texte\n\nTexte fourni par l'utilisateur, découpé en quatrains."
+}
