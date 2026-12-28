@@ -15,6 +15,9 @@ All notable changes to this project are documented in this file. The format is b
 - `/montpellier` and `/chansons` pages, linked from the menu
 - Song list on `/chansons`, read from one JSON file per song in `public/songs/`, with title, performer and Spotify link
 - Song pages at `/<slug>` with lyrics, credits, recordings and notes, generated from `public/songs/`
+- Eight French nursery rhymes in `public/songs/`, tagged `comptine`
+- Tout, Standards and Comptines filter on `/chansons`, kept in the URL as `?tag=`
+- The `Texte` section of a song's notes stays in its file and is not displayed
 
 ### Changed
 
