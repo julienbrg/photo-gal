@@ -1,0 +1,34 @@
+{
+  "id": "un-elephant",
+  "kind": "song",
+  "title": "Un éléphant",
+  "lang": "fr",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Un éléphant",
+        "Qui se baladait",
+        "Tout doucement",
+        "Dans la forêt",
+        "Il avait sur le dos",
+        "Un petit perroquet",
+        "Qui s'appelait Jacquot",
+        "Et qui buvait du lait"
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nComptine traditionnelle, à ne pas confondre avec « Un éléphant qui se balançait », dont l'histoire et la mélodie sont différentes.\n\n## Texte\n\nTexte fourni par l'utilisateur. Il n'a pas pu être comparé à une autre source, et ni auteur ni date n'ont été trouvés."
+}
