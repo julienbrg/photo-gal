@@ -1,0 +1,83 @@
+{
+  "id": "petit-garcon",
+  "kind": "song",
+  "title": "Petit garçon",
+  "lang": "fr",
+  "date": "1968",
+  "tags": [
+    "comptine",
+    "noël"
+  ],
+  "credits": [
+    {
+      "name": "Graeme Allwright",
+      "role": "words"
+    },
+    {
+      "name": "Roger Miller",
+      "role": "music"
+    }
+  ],
+  "recordings": [
+    {
+      "performer": "Graeme Allwright",
+      "year": 1968
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Petit garçon",
+        "Dans son manteau rouge et blanc",
+        "Sur un traîneau porté par le vent",
+        "Il descendra par la cheminée",
+        "Petit garçon, il est l’heure d’aller se coucher."
+      ]
+    },
+    {
+      "label": "Refrain",
+      "lines": [
+        "Tes yeux se voilent",
+        "Écoute les étoiles",
+        "Tout est calme, reposé",
+        "Entends-tu les clochettes tintinnabuler ?"
+      ]
+    },
+    {
+      "lines": [
+        "Et demain matin, petit garçon",
+        "Tu trouveras dans tes chaussons",
+        "Tous les jouets dont tu as rêvé",
+        "Petit garçon il est l’heure d’aller se coucher."
+      ]
+    },
+    {
+      "label": "Refrain",
+      "lines": [
+        "Tes yeux se voilent",
+        "Écoute les étoiles",
+        "Tout est calme, reposé",
+        "Entends-tu les clochettes tintinnabuler ?"
+      ]
+    },
+    {
+      "lines": [
+        "Et demain matin, petit garçon",
+        "Tu trouveras dans tes chaussons",
+        "Tous les jouets dont tu as rêvé",
+        "Et maintenant il est l’heure d’aller se coucher."
+      ]
+    },
+    {
+      "label": "Refrain",
+      "lines": [
+        "Tes yeux se voilent",
+        "Écoute les étoiles",
+        "Tout est calme, reposé",
+        "Entends-tu les clochettes tintinnabuler ?"
+      ]
+    }
+  ],
+  "source": "https://en.wikipedia.org/wiki/Old_Toy_Trains",
+  "notes": "## Histoire\n\nAdaptation française par Graeme Allwright, en 1968, de « Old Toy Trains », que Roger Miller avait écrite en 1967 pour son fils Dean.\n\n## Interprétations\n\nNana Mouskouri l'a aussi chantée en français. En 2014, la reprise de Garou et Ryan a été la chanson officielle du Téléthon.\n\n## Texte\n\nTexte fourni par l'utilisateur, refrain réécrit en entier à chaque reprise."
+}

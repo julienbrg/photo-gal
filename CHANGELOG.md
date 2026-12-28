@@ -16,6 +16,7 @@ All notable changes to this project are documented in this file. The format is b
 - Song list on `/chansons`, read from one JSON file per song in `public/songs/`, with title, performer and Spotify link
 - Song pages at `/<slug>` with lyrics, credits, recordings and notes, generated from `public/songs/`
 - Nine French nursery rhymes in `public/songs/`, tagged `comptine`
+- « Petit garçon » (tagged `comptine`) and « Syracuse » (tagged `standard`) in `public/songs/`
 - Tout, Standards and Comptines filter on `/chansons`, kept in the URL as `?tag=`
 - The `Texte` section of a song's notes stays in its file and is not displayed
 
