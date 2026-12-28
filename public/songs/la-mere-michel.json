@@ -1,0 +1,58 @@
+{
+  "id": "la-mere-michel",
+  "kind": "song",
+  "title": "La mère Michel",
+  "lang": "fr",
+  "date": "c. 1820",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "C'est la mère Michel qui a perdu son chat,",
+        "Qui crie par la fenêtre à qui le lui rendra.",
+        "C'est le père Lustucru",
+        "Qui lui a répondu :",
+        "« Allez, la mère Michel, votre chat n'est pas perdu ! »"
+      ]
+    },
+    {
+      "label": "chorus",
+      "lines": [
+        "Sur l'air du tralalala,",
+        "Sur l'air du tralalala,",
+        "Sur l'air du tradéridéra et tralala !"
+      ]
+    },
+    {
+      "lines": [
+        "C'est la mère Michel qui lui a demandé :",
+        "« Mon chat n'est pas perdu, vous l'avez donc trouvé ? »",
+        "Et le père Lustucru",
+        "Lui a répondu :",
+        "« Donnez une récompense, il vous sera rendu. »"
+      ]
+    },
+    {
+      "lines": [
+        "Et la mère Michel lui dit : « C'est décidé,",
+        "Si vous rendez mon chat, vous aurez un baiser. »",
+        "Mais le père Lustucru,",
+        "Qui n'en a pas voulu,",
+        "Lui dit : « Pour un lapin votre chat est vendu ! »"
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nLes paroles actuelles étaient populaires dans les années 1820. L'air est plus ancien : il servait à une chanson à la gloire du maréchal de Catinat (1637-1712), « Ah ! si j'avais connu Monsieur de Catinat ».\n\nLe père Lustucru est lui aussi antérieur à la chanson : on le trouve au XVIIe siècle dans des pièces et des libelles satiriques.\n\n## Texte\n\nTexte fourni par l'utilisateur, qui ne donne le refrain qu'après le premier couplet. La date est approximative."
+}
