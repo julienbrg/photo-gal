@@ -1,0 +1,47 @@
+{
+  "id": "le-bon-roi-dagobert",
+  "kind": "song",
+  "title": "Le bon roi Dagobert",
+  "lang": "fr",
+  "date": "c. 1787",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Le bon roi Dagobert",
+        "A mis sa culotte à l'envers.",
+        "Le grand saint Éloi",
+        "Lui dit : « Ô mon roi,",
+        "Votre Majesté",
+        "Est mal culottée.",
+        "– C'est vrai, lui dit le roi,",
+        "Je vais la remettre à l'endroit. »"
+      ]
+    },
+    {
+      "lines": [
+        "Le bon roi Dagobert",
+        "Chassait dans la plaine d'Anvers.",
+        "Le grand saint Éloi",
+        "Lui dit : « Ô mon roi,",
+        "Votre Majesté",
+        "Est bien essoufflée.",
+        "– C'est vrai, lui dit le roi,",
+        "Un lapin courait après moi. »"
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nChanson parodique de la fin du XVIIIe siècle, sur un air de chasse plus ancien, la « Fanfare du grand cerf ». Sous le nom du roi mérovingien, elle viserait plutôt Louis XVI.\n\nDes couplets s'y sont ajoutés au fil du temps. À la fin de l'Empire, certains se moquaient de Napoléon et de la campagne de Russie, et la police interdit la chanson pendant les Cent-Jours.\n\n## Texte\n\nTexte fourni par l'utilisateur : deux couplets, sur plus de vingt recensés. La date est approximative."
+}
