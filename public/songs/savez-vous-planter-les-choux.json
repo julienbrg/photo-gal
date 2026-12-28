@@ -1,0 +1,86 @@
+{
+  "id": "savez-vous-planter-les-choux",
+  "kind": "song",
+  "title": "Savez-vous planter les choux",
+  "lang": "fr",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Savez-vous planter les choux,",
+        "À la mode, à la mode,",
+        "Savez-vous planter les choux,",
+        "À la mode de chez nous ?"
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec le doigt,",
+        "À la mode, à la mode,",
+        "On les plante avec le doigt,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec la main,",
+        "À la mode, à la mode,",
+        "On les plante avec la main,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec le pied,",
+        "À la mode, à la mode,",
+        "On les plante avec le pied,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec le genou,",
+        "À la mode, à la mode,",
+        "On les plante avec le genou,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec le coude,",
+        "À la mode, à la mode,",
+        "On les plante avec le coude,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec le nez,",
+        "À la mode, à la mode,",
+        "On les plante avec le nez,",
+        "À la mode de chez nous."
+      ]
+    },
+    {
+      "lines": [
+        "On les plante avec la tête,",
+        "À la mode, à la mode,",
+        "On les plante avec la tête,",
+        "À la mode de chez nous."
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nRonde traditionnelle à gestes : à chaque couplet, les enfants font mine de planter avec la partie du corps nommée. On la dit souvent médiévale, sans qu'une source ancienne vienne l'appuyer.\n\n## Texte\n\nTexte fourni par l'utilisateur, qui ne donnait en entier que les deux premiers couplets, suivis de la liste des autres parties du corps. Les couplets suivants ont été écrits sur le même modèle, dans l'ordre de cette liste. Ni auteur ni date n'ont été trouvés."
+}
