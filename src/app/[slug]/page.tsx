@@ -2,7 +2,7 @@ import { Box, Container, Heading, Link, Stack, Text } from '@chakra-ui/react'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Markdown from 'react-markdown'
-import { getSong, getSongIds, groupCredits } from '../chansons/songs'
+import { getSong, getSongIds, groupCredits, withoutProvenance } from '../chansons/songs'
 
 export const dynamicParams = false
 
@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function SongPage({ params }: Props) {
   const song = await getSong((await params).slug)
   if (!song) notFound()
+  const notes = withoutProvenance(song.notes)
 
   return (
     <Container maxW="2xl" py={12}>
@@ -66,7 +67,7 @@ export default async function SongPage({ params }: Props) {
       </Stack>
 
       {song.recordings && song.recordings.length > 0 && (
-        <Box mt={12}>
+        <Box mt={32}>
           <Heading as="h2" size="md" mb={3}>
             Enregistrements
           </Heading>
@@ -109,8 +110,8 @@ export default async function SongPage({ params }: Props) {
         </Box>
       )}
 
-      {song.notes && (
-        <Box mt={12}>
+      {notes && (
+        <Box mt={32}>
           <Markdown
             components={{
               h2: ({ children }) => (
@@ -126,7 +127,7 @@ export default async function SongPage({ params }: Props) {
               ),
             }}
           >
-            {song.notes}
+            {notes}
           </Markdown>
         </Box>
       )}

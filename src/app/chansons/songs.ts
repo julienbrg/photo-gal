@@ -57,3 +57,11 @@ export function groupCredits(credits: Credit[]): { name: string; roles: string[]
   for (const { name, role } of credits) byName.set(name, [...(byName.get(name) ?? []), role])
   return [...byName].map(([name, roles]) => ({ name, roles }))
 }
+
+export function withoutProvenance(notes = ''): string {
+  return notes
+    .split(/^(?=## )/m)
+    .filter(section => !/^## Texte\s*$/m.test(section))
+    .join('')
+    .trim()
+}

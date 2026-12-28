@@ -1,6 +1,6 @@
 'use client'
 
-import { Box, Button, Flex, Link, Stack, Text } from '@chakra-ui/react'
+import { Box, Flex, Link, Stack, Text } from '@chakra-ui/react'
 import NextLink from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import type { Song } from './songs'
@@ -23,22 +23,21 @@ export function SongList({ songs, tag = null }: { songs: SongItem[]; tag?: strin
 
   return (
     <>
-      <Flex wrap="wrap" justify="center" gap={2} mb={6} as="nav" aria-label="Filtrer par genre">
+      <Flex wrap="wrap" justify="center" gap={6} mb={8} as="nav" aria-label="Filtrer par genre">
         {FILTERS.map(({ tag, label }) => {
           const current = tag === active
           return (
-            <Button
+            <Link
               key={label}
               asChild
-              size="xs"
-              px={3}
-              gap={1.5}
-              rounded="full"
-              variant={current ? 'solid' : 'outline'}
-              bg={current ? 'brand.primary' : undefined}
-              borderColor={current ? 'brand.primary' : undefined}
-              color={current ? 'white' : undefined}
-              _hover={current ? { bg: 'brand.secondary' } : undefined}
+              py={1}
+              fontSize="sm"
+              color={current ? 'fg' : 'fg.muted'}
+              textDecoration={current ? 'underline' : 'none'}
+              textDecorationColor="brand.accent"
+              textDecorationThickness="2px"
+              textUnderlineOffset="6px"
+              _hover={{ color: 'fg' }}
             >
               <NextLink
                 href={tag ? `/chansons?tag=${tag}` : '/chansons'}
@@ -46,11 +45,8 @@ export function SongList({ songs, tag = null }: { songs: SongItem[]; tag?: strin
                 aria-current={current ? 'page' : undefined}
               >
                 {label}
-                <Text as="span" opacity={0.7} fontVariantNumeric="tabular-nums">
-                  {withTag(songs, tag).length}
-                </Text>
               </NextLink>
-            </Button>
+            </Link>
           )
         })}
       </Flex>
