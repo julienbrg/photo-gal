@@ -1,0 +1,99 @@
+{
+  "id": "lundi-matin",
+  "kind": "song",
+  "title": "Lundi matin",
+  "lang": "fr",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Traditionnel",
+      "role": "words"
+    },
+    {
+      "name": "Traditionnel",
+      "role": "music"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Lundi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons mardi ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Mardi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons mercredi ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Mercredi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons jeudi ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Jeudi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons vendredi ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Vendredi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons samedi ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Samedi matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous reviendrons dimanche ! »"
+      ]
+    },
+    {
+      "lines": [
+        "Dimanche matin,",
+        "L'empereur, sa femme et le petit prince",
+        "Sont venus chez moi",
+        "Pour me serrer la pince.",
+        "Comme j'étais parti,",
+        "Le petit prince a dit :",
+        "« Puisque c'est ainsi, nous ne reviendrons plus ! »"
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nChanson populaire de la seconde moitié du XIXe siècle. On reconnaît d'ordinaire dans ses personnages Napoléon III, l'impératrice Eugénie et leur fils, le prince impérial. Elle sert aujourd'hui à apprendre les jours de la semaine.\n\nUne variante remplace l'empereur et sa femme par le roi et la reine.\n\n## Texte\n\nTexte fourni par l'utilisateur, qui ne donnait en entier que les couplets du lundi et du dimanche. Les couplets du mardi au samedi ont été écrits sur le même modèle. Ni auteur ni date précise n'ont été trouvés."
+}
