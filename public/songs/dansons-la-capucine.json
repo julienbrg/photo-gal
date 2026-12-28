@@ -1,0 +1,46 @@
+{
+  "id": "dansons-la-capucine",
+  "kind": "song",
+  "title": "Dansons la capucine",
+  "lang": "fr",
+  "date": "1868",
+  "tags": [
+    "comptine"
+  ],
+  "credits": [
+    {
+      "name": "Jean-Baptiste Clément",
+      "role": "words"
+    }
+  ],
+  "blocks": [
+    {
+      "lines": [
+        "Dansons la capucine,",
+        "Y a pas de pain chez nous,",
+        "Y en a chez la voisine,",
+        "Mais ce n'est pas pour nous.",
+        "You !"
+      ]
+    },
+    {
+      "lines": [
+        "Dansons la capucine,",
+        "Y a pas de vin chez nous,",
+        "Y en a chez la voisine,",
+        "Mais ce n'est pas pour nous.",
+        "You !"
+      ]
+    },
+    {
+      "lines": [
+        "Dansons la capucine,",
+        "Y a pas de feu chez nous,",
+        "Y en a chez la voisine,",
+        "Mais ce n'est pas pour nous.",
+        "You !"
+      ]
+    }
+  ],
+  "notes": "## Histoire\n\nRonde publiée en 1868 par Jean-Baptiste Clément, l'auteur du *Temps des cerises*. Il l'aurait tenue de sa grand-mère, qui avait connu la Révolution ; cette origine n'est pas vérifiée.\n\n## Texte\n\nTexte fourni par l'utilisateur. Les sources ne s'accordent pas sur la musique, attribuée tantôt à Joseph Darcier, tantôt à Marcel Legay : elle n'est donc pas créditée."
+}
